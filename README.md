@@ -1,3 +1,13 @@
+# Meridian-Prism V2 · 最新交付版本（#5469）
+
+**请以 [V2 正式发布及完整下载](https://github.com/hjh006/meridian-prism-5469/releases/tag/v2.0.0) 为准。** 20 个独立资产已逐一核对字节数及 SHA256；完整 336 帧与 397 个包内文件校验通过。
+
+详细提取方法、变更和核验边界见 [V2-DELIVERY.md](V2-DELIVERY.md)。
+
+以下为原 V1 说明，根目录原工程、帧及旧 SHA256SUMS 保留为历史；核验 V1 请使用 [原始固定提交](https://github.com/hjh006/meridian-prism-5469/tree/bde58132ae8103e752157bb40529839150abbb9b)。
+
+---
+
 # 机械手表 · Meridian-Prism
 
 先看 `07_output/Sound.mp4` 或无音轨的 `07_output/Silent.mp4`。两版复用同一条 H.264 视频流，时长 14.000 秒，1280 × 720，24 fps。音效是原创非音乐设计，不表示实物声音。
