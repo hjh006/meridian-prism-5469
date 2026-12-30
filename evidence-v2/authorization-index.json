@@ -1,0 +1,58 @@
+{
+  "order": "5469",
+  "version": "V2",
+  "release": "https://github.com/hjh006/meridian-prism-5469/releases/tag/v2.0.0",
+  "release_tag_commit": "713d15beb03289401b0c9ab600d5dfae9b184f0b",
+  "suite_sha256": "24a383b2640f190f22edd923b3ae0eb444ea35305b4d2657c39913a99f4a601f",
+  "scope": "仅依实际约定的商业广告用途及可授予权利。保留原 RIGHTS.md 的所有边界。此索引不代签或扩大许可。",
+  "files": {
+    "project": {
+      "path": "01_project/Meridian-Prism.blend",
+      "sha256": "5e1b7fe59ca9c9202076981756b81a93241e9ceaff49e62ae606fbc7021a31ea"
+    },
+    "terms": {
+      "path": "RIGHTS.md",
+      "sha256": "17089778ebdf9293897794dadcae88ea26dc7d46b287e56e67fba0a68dcc82cb"
+    },
+    "inventory": {
+      "path": "RightsFiles.csv",
+      "sha256": "3c59a72e0acf757784c66fbc21f9e14fb56e8816bac18d717ca459a01b49cded"
+    },
+    "source_and_tools": {
+      "path": "BOM.csv",
+      "sha256": "44490d6bf2c880b9096bbd07d3fdf1036f81fe2c392742698418637e531cc2fb"
+    },
+    "observational_references": {
+      "path": "reference-to-model.md",
+      "sha256": "4934b5f4557b3c1f3880947a552ba3554b618906c8b0e724a3da64ffc347d20d"
+    },
+    "release_manifest": {
+      "path": "manifest.json",
+      "sha256": "dd02a9ced9558d594109f5dcd8bb62b7c23c64d7278b532b94d85e4c15418536"
+    },
+    "editing": {
+      "path": "05_edit/Assembly.blend",
+      "sha256": "7270ec86006364e4775417a91248c7883ed1a59755715f8551d25143c9589890"
+    },
+    "sound": {
+      "path": "06_audio/Sound.wav",
+      "sha256": "1b695f687767a436022172fbd6db38659e32f0c321d21f356d52af92ead48068"
+    },
+    "audio_source": {
+      "path": "06_audio/sonic.py",
+      "sha256": "844105a074f2c77f89b480c8e1adaaeb3525b50536289023fb1b03171abbf3ac"
+    },
+    "silent_master": {
+      "path": "07_output/Silent.mp4",
+      "sha256": "401aa51874757818a7b6801e33bd9511e7b5815e55d14c5149230d624c5642a0"
+    },
+    "sound_master": {
+      "path": "07_output/Sound.mp4",
+      "sha256": "0a101aa7d2d46305df7b64d042ae1417a647cb3e624e91f6bcc2a1cd9c818a64"
+    },
+    "preview": {
+      "path": "08_preview/Timeline.jpg",
+      "sha256": "2b8ec18bb9c558fb5faabbb2e6dcc5f418f5a570e98bd7af838a19087c677964"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+shot,first,last_inclusive,duration_s,action,camera,render,review,rerender_frames
+S01,1,96,4.0,S01 环绕弧形表壳，沿表耳与表镜外缘展现轮廓。,Orbit,04_render/S01/F_####.png,08_preview/S01/Preview.mp4,1 48 96
+S02,97,216,5.0,S02 从刻度和指针轴心移向表冠，近看青绿色盘面、拉丝金属和表镜的反射层次。,Orbit.001,04_render/S02/F_####.png,08_preview/S02/Preview.mp4,97 156 216
+S03,217,336,5.0,S03 沿分节表链转向折叠扣，展示扣件开合后回到整表主视觉。,Orbit.002,04_render/S03/F_####.png,08_preview/S03/Preview.mp4,217 276 336
